@@ -1,0 +1,24 @@
+button{
+    background-color: aqua;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 5px;
+    display: block; 
+}
+
+.boton{
+    padding-top: 50px;
+    padding-block: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imag{
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
